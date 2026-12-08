@@ -21,8 +21,13 @@ Use Cases
 
 ## Status
 TODO
-* <todo: consider, relaitonal db oltp>
-* <todo: consider, data warehouse db olap rolap>
+* <todo: consider, relaitonal db oltp, prioritise relational for architecture slice front to back, >
+* <todo: consider, data warehouse db olap rolap, 3rd >
+* <todo: consider, event streaming platform esp, 2nd >
+* <todo: consider, all ReadMe.txt or ReadMe.md to README.md in metadata and transforms >
+* <todo: consider, k8s for deployment in local kinds instance, and docker containers?, >
+* <todo: consider, Gitea for local host cicd pipeline transferable to GitHub, k8s compatible runner,  >
+* <todo: consider, evaluate GitHub for cicd pipeline >
 
 DONE
 * <done: consider, intent to commit>
