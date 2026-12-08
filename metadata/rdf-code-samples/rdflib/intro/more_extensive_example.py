@@ -35,7 +35,7 @@ g.add((cit_arc, FOAF.nick, Literal("Bogen", lang="gd")))
 g.add((cit_arc, FOAF.nick, Literal("Āchi", lang="jp")))
 g.add((cit_arc, FOAF.nick, Literal("Kemer", lang="tr")))
 g.add((cit_arc, FOAF.nick, Literal("Арка", lang="ru")))
-g.add((cit_arc, FOAF.nick, Literal("Арка", lang="ua")))
+g.add((cit_arc, FOAF.nick, Literal("Арка", lang="uk")))
 g.add((cit_arc, FOAF.name, Literal("Citizen Architect")))
 g.add((cit_arc, FOAF.mbox, Literal("mailto:citizen.architect@anthropogenicglobalwarming.org")))
 

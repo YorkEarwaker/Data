@@ -14,7 +14,8 @@
 * https://tomcat.apache.org/tomcat-10.1-doc/index.html
 
 * **
-* Stale links in documentation, non of these resolve
+* Name space declarations for Jean OOTB reasoners
+* For use in Jean configuration files
 * https://jena.apache.org/documentation/fuseki2/fuseki-configuration.html
 * ping -t jena.hpl.hp.com
 * Ping request could not find host jena.hpl.hp.com. Please check the name and try again.

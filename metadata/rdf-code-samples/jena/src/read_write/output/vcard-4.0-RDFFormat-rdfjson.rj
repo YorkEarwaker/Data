@@ -7,7 +7,7 @@
      ] ,
     "http://www.w3.org/2006/vcard/ns#n" : [ { 
       "type" : "bnode" ,
-      "value" : "_:53b57b92-4bc3-48ce-b613-ebbcc64baf32"
+      "value" : "_:68186adc-5f37-44b6-8d71-7764562f9d1f"
     }
      ] ,
     "http://www.w3.org/2006/vcard/ns#organization-name" : [ { 
@@ -22,7 +22,7 @@
      ]
   }
    ,
-  "_:53b57b92-4bc3-48ce-b613-ebbcc64baf32" : { 
+  "_:68186adc-5f37-44b6-8d71-7764562f9d1f" : { 
     "http://www.w3.org/2006/vcard/ns#family-name" : [ { 
       "type" : "literal" ,
       "value" : "Scientist"

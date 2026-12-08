@@ -1,0 +1,7 @@
+<http://agw.org/citizen-scientist> <http://www.w3.org/2006/vcard/ns#organization-name> "Anthropogenic Global Warming" .
+<http://agw.org/citizen-scientist> <http://www.w3.org/2006/vcard/ns#nickname> "Zensci" .
+<http://agw.org/citizen-scientist> <http://www.w3.org/2006/vcard/ns#n> _:B68186adcX2D5f37X2D44b6X2D8d71X2D7764562f9d1f .
+<http://agw.org/citizen-scientist> <http://www.w3.org/2006/vcard/ns#fn> "Citizen Scientist" .
+_:B68186adcX2D5f37X2D44b6X2D8d71X2D7764562f9d1f <http://www.w3.org/2006/vcard/ns#honorific-prefix> "Mr" .
+_:B68186adcX2D5f37X2D44b6X2D8d71X2D7764562f9d1f <http://www.w3.org/2006/vcard/ns#family-name> "Scientist" .
+_:B68186adcX2D5f37X2D44b6X2D8d71X2D7764562f9d1f <http://www.w3.org/2006/vcard/ns#given-name> "Citizen" .

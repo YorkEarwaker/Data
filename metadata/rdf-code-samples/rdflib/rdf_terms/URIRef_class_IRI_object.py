@@ -1,4 +1,4 @@
-# IRI Internatonal Resource Identifier
+# Node with an IRI Internatonal Resource Identifier
 # rdflib Python; class rdflib.term.URIRef(value: str, base: str | None = None )
 # w3     RDF 1.1; IRI Section https://www.w3.org/TR/rdf11-concepts#section-IRIs
 

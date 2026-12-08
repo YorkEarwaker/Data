@@ -1,4 +1,0 @@
-metadata things
-
-* RDF
-* RDFS

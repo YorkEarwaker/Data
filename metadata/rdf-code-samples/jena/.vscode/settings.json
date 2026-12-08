@@ -1,0 +1,12 @@
+
+
+{
+	"java.jdt.ls.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.4.7-hotspot",
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "c:\\Users\\yorke\\Documents\\env\\Jena\\apache-jena-5.2.0\\lib/**/*.jar"
+    ]
+}

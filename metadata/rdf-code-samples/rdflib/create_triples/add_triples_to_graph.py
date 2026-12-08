@@ -18,4 +18,3 @@ g.add((cit_com_fcr, RDF.type, FOAF.Person))
 g.add((cit_com_fcr, FOAF.name, Literal("Citizen Communications Officer")))
 
 print(g.serialize())
-

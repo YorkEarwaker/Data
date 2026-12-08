@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE rdf:RDF [
+	<!ENTITY epid 'http://oro.open.ac.uk/id/'>
+	<!ENTITY void 'http://rdfs.org/ns/void#'>
+	<!ENTITY xsd 'http://www.w3.org/2001/XMLSchema#'>
+	<!ENTITY cc 'http://creativecommons.org/ns#'>
+	<!ENTITY ep 'http://eprints.org/ontology/'>
+	<!ENTITY eprel 'http://eprints.org/relation/'>
+	<!ENTITY dc 'http://purl.org/dc/elements/1.1/'>
+	<!ENTITY bibo 'http://purl.org/ontology/bibo/'>
+	<!ENTITY geo 'http://www.w3.org/2003/01/geo/wgs84_pos#'>
+	<!ENTITY owl 'http://www.w3.org/2002/07/owl#'>
+	<!ENTITY event 'http://purl.org/NET/c4dm/event.owl#'>
+	<!ENTITY skos 'http://www.w3.org/2004/02/skos/core#'>
+	<!ENTITY foaf 'http://xmlns.com/foaf/0.1/'>
+	<!ENTITY rdfs 'http://www.w3.org/2000/01/rdf-schema#'>
+	<!ENTITY rdf 'http://www.w3.org/1999/02/22-rdf-syntax-ns#'>
+	<!ENTITY dct 'http://purl.org/dc/terms/'>
+]>
+<rdf:RDF xmlns:epid='&epid;' xmlns:void='&void;' xmlns:xsd='&xsd;' xmlns:cc='&cc;' xmlns:ep='&ep;' xmlns:eprel='&eprel;' xmlns:dc='&dc;' xmlns:bibo='&bibo;' xmlns:geo='&geo;' xmlns:owl='&owl;' xmlns:event='&event;' xmlns:skos='&skos;' xmlns:foaf='&foaf;' xmlns:rdfs='&rdfs;' xmlns:rdf='&rdf;' xmlns:dct='&dct;'>
+
+
+  <rdf:Description rdf:about="">
+    <foaf:primaryTopic rdf:resource="http://oro.open.ac.uk/id/eprint/2824" />
+    <rdfs:comment rdf:datatype="&xsd;string">The repository administrator has not yet configured an RDF license.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://oro.open.ac.uk/2824/">
+    <dc:format>text/html</dc:format>
+    <dc:title>HTML Summary of #2824 
+
+Worlds out of nothing: a course in the history of geometry in the 19th Century
+
+</dc:title>
+    <foaf:primaryTopic rdf:resource="http://oro.open.ac.uk/id/eprint/2824" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://oro.open.ac.uk/id/eprint/2824#authors">
+    <rdf:_1 rdf:resource="&epid;person/ext-jjg6" />
+  </rdf:Description>
+  <rdf:Description rdf:about="http://oro.open.ac.uk/id/eprint/2824">
+    <bibo:abstract rdf:datatype="&xsd;string">Worlds out of Nothing is the first book to provide a course on the history of geometry in the 19th Century, and it is based on the latest historical research. Emphasis is placed on understanding the historical significance of the new mathematics: why it was done, how, if at all, it was appreciated, what new questions did it generate? Topics covered in the first part of the course are projective geometry, especially the concept of  duality (in the work of Gergonne, Poncelet and Chasles), and non-Euclidean geometry (the work of Gauss, Bolyai and Lobachevskii). The course then moves on to the study of the singular points of algebraic curves (Plücker’s equations) and their role in resolving a paradox in the theory of duality, to Riemann’s work on differential geometry, and to Beltrami’s role in successfully establishing non-Euclidean geometry as a rigorous mathematical subject. The final part of the course considers how projective geometry rose to a central position in geometry (exemplified by Klein’s Erlangen Program) and then looks at Poincaré’s ideas about non-Euclidean geometry and its possible physical and philosophical significance. It ends with a series of discussions about geometry: geometry and formalism (Italian work and Hilbert’s Foundations of Geometry), geometry and physics (a look at some ideas of Einstein’s), and geometry and truth. An Appendix describes how von Staudt gave an independent foundation for projective geometry and how his work it was received.</bibo:abstract>
+    <bibo:authorList rdf:resource="http://oro.open.ac.uk/id/eprint/2824#authors" />
+    <bibo:isbn>9781846286322</bibo:isbn>
+    <bibo:status rdf:resource="http://purl.org/ontology/bibo/status/peerReviewed" />
+    <dct:creator rdf:resource="&epid;person/ext-jjg6" />
+    <dct:date>2007</dct:date>
+    <dct:isPartOf rdf:resource="http://oro.open.ac.uk/id/repository" />
+    <dct:publisher rdf:resource="&epid;org/ext-1c5ddec173ca8cdfba8b274309638579" />
+    <dct:title rdf:datatype="&xsd;string">Worlds out of nothing: a course in the history of geometry in the 19th Century</dct:title>
+    <owl:sameAs rdf:resource="urn:isbn:9781846286322" />
+    <rdf:type rdf:resource="&bibo;Article" />
+    <rdf:type rdf:resource="&bibo;Book" />
+    <rdf:type rdf:resource="&ep;BookEPrint" />
+    <rdf:type rdf:resource="&ep;EPrint" />
+    <rdfs:seeAlso rdf:resource="http://oro.open.ac.uk/2824/" />
+  </rdf:Description>
+  <rdf:Description rdf:about="&epid;org/ext-1c5ddec173ca8cdfba8b274309638579">
+    <foaf:name rdf:datatype="&xsd;string">Springer</foaf:name>
+    <rdf:type rdf:resource="&foaf;Organization" />
+  </rdf:Description>
+  <rdf:Description rdf:about="&epid;person/ext-jjg6">
+    <foaf:familyName rdf:datatype="&xsd;string">Gray</foaf:familyName>
+    <foaf:givenName rdf:datatype="&xsd;string">Jeremy</foaf:givenName>
+    <foaf:name rdf:datatype="&xsd;string">Jeremy Gray</foaf:name>
+    <rdf:type rdf:resource="&foaf;Person" />
+  </rdf:Description>
+
+
+</rdf:RDF>

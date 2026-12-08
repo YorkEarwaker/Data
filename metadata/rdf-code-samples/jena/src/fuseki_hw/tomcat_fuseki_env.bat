@@ -31,6 +31,7 @@
 
 :: Set your cmd tomcat home
 set CATALINA_HOME=C:\path\to\your\tomcat\apache-tomcat-10.1.31
+set CATALINA_BASE=C:\path\to\your\tomcat\apache-tomcat-10.1.31
 
 :: Set your java home
 set JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.4.7-hotspot
