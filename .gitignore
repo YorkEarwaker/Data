@@ -26,3 +26,6 @@ replay_pid*
 # client side files, output from xsl tranasformation, or as curtesy to render page as expected
 *.html
 *.css
+
+# Python virtual environments
+.venv
