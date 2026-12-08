@@ -27,5 +27,7 @@ replay_pid*
 *.html
 *.css
 
-# Python virtual environments
+# Python, VS Code, Theia,  virtual environments
 .venv
+.theia
+.vscode
