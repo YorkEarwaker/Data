@@ -19,7 +19,10 @@ DONE
 
 ## Libs
 
-* Apache Doris, [WS](https://doris.apache.org/), ASF, 
+* Apache Doris, [WS](https://doris.apache.org/), ASF, 100% foss
+* StarRocks, [WS](https://www.starrocks.io/index.html), Doris fork, core foss, some licenced extensions, 
+* ClickHouse? 
+* ...
 
 ## References
 
