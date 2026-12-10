@@ -12,7 +12,7 @@ Objectives
 ## Status
 TODO
 * <todo: consider, k8s PostgreSQL instance, >
-* <todo: consider, PostgreSQL as back end for schema repository, A? >
+* <todo: consider, PostgreSQL as back end for schema repository, Apicurio Registry as schema registry for AGW project >
 
 DONE
 * <done: consider, intent to commit>
@@ -20,7 +20,8 @@ DONE
 
 ## Libs
 
-PostgreSQL
+* PostgreSQL, [WS](https://www.postgresql.org/)
+* Apicurio Registry, [WS](https://www.apicur.io/), schema registry
 
 ## References
 
