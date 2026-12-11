@@ -19,25 +19,9 @@ DONE
 
 ## Libs
 
-Event based sofeware systems
-* Apex, Apache,
-* Flink, Apache, 
 * Kafka, Apache, [WS](https://kafka.apache.org/), LinkedIn,
-* NiFi, Apache,
-* Storm, Apache,
-* Spark, Apache
-* Samza, Apache, LinkedIn,
-
-EAI?
-*  WS02 LLC,
-* ..
-
-Streaming (processing) as a Service
-* The usual suspects
 
 ## References
 
-* Event Stream Processing, WP
-* Complex Event Processing, WP
 * Stream Processing [WP](https://en.wikipedia.org/wiki/Stream_processing)
 * Stream Analytics, WP
