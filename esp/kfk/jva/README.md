@@ -9,9 +9,9 @@ Objectives
 
 ## Status
 TODO
-* <todo: consider, kafka hellow world /hwd >
-* <todo: consider, event data feed to direct to Doris dwh, >
-* <todo: consider, apache flink integration with Doris dwn>
+* <todo: consider, kafka hello world /hwd >
+* <todo: consider, event data feed direct to Doris dwh, >
+* <todo: consider, apache flink integration with Doris dwh, >
 
 DONE
 * <done: consider, intent to commit>
@@ -19,4 +19,4 @@ DONE
 ## References
 
 Docs
-* kafka
+* kafka, [WS](https://kafka.apache.org/documentation)
