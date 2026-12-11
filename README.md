@@ -32,6 +32,17 @@ TODO
 DONE
 * <done: consider, intent to commit>
 
+## Output
+
+Context diagrm - AGW data platform
+* Core AGW data platform capabilities
+* End to end data flow
+* Ingress and egress elided, not shown below
+```
+        RDB            CDC        ESP       Schema       DWH
+     PostgreSQL --> Debezium --> Kafka --> Apicurio --> Doris
+```
+
 ## References
 
 * Data, WP
