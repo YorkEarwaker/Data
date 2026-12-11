@@ -11,12 +11,12 @@ Objectives
 
 ## Status
 TODO
-* <todo: consider, other streaming related products, flink likely future scope, spark to revisit not at this point 2026.12.11, >
 * <todo: consider, Streaming (processing) as a Service, The usual suspects, >
 
 DONE
 * <done: consider, intent to commit>
 * <done; consider, apache kafka event streaming, kafka candiate selected as part of AGW data platform >
+* <done: consider, other streaming related products, flink likely future scope, spark to revisit not at this point 2026.12.11, >
 
 ## Libs
 
