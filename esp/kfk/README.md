@@ -21,6 +21,9 @@ DONE
 
 * Kafka, Apache, [WS](https://kafka.apache.org/), LinkedIn,
 * Kafka ecosystem, [WS](https://cwiki.apache.org/confluence/spaces/KAFKA/pages/30747974/Ecosystem)
+* Apicurio Registry, [WS](https://www.apicur.io/), schema registry
+* Debezium, [](), cdc
+* KRaft, 
 
 ## References
 
