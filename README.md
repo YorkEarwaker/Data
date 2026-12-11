@@ -39,15 +39,24 @@ Context diagrm - AGW data platform
 * End to end data flow
 * Ingress and egress elided, not shown below
 ```
-        RDB            CDC        ESP       Schema       DWH
+        RDB            CDC        ESP        SAR         DWH
      PostgreSQL --> Debezium --> Kafka --> Apicurio --> Doris
 ```
 
 ## References
 
+Terms
+* Relational database, rdb,
+* Change data capture, cdc,
+* Event streaming platform, esp, 
+* Schema & api registry, sar,
+* Data warehouse, dwh, 
+
+Use Cases?
 * Data, WP
 * Epistemology WP, 
 * Ontology WP, 
 * Onomastics [WP](https://en.wikipedia.org/wiki/Onomastics)
 * ...
+
 
