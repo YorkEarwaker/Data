@@ -11,7 +11,7 @@ Objectives
 
 ## Status
 TODO
-* <todo: consider, other streaming related products, flink?, spark?, >
+* <todo: consider, other streaming related products, flink likely future scope, spark to revisit not at this point 2026.12.11, >
 * <todo: consider, Streaming (processing) as a Service, The usual suspects, >
 
 DONE
@@ -22,8 +22,8 @@ DONE
 
 Event based sofeware systems
 * Apex, Apache,
-* Flink, Apache, 
-* Kafka, Apache, [WS](https://kafka.apache.org/), LinkedIn,
+* Flink, Apache, future scope
+* Kafka, Apache, [WS](https://kafka.apache.org/), LinkedIn, current scope, adopted
 * NiFi, Apache,
 * Storm, Apache,
 * Spark, Apache
