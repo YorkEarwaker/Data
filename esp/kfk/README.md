@@ -1,4 +1,4 @@
-# Kafka kfk
+# Apache Kafka kfk
 
 Events through time, event stream processing
 
@@ -11,7 +11,8 @@ Objectives
 
 ## Status
 TODO
-* <todo: consider, install kafka, >
+* <todo: consider, K8s intance for kafka for evaluation, >
+* <todo: consider, install Apache kafka, >
 
 DONE
 * <done: consider, intent to commit >
@@ -21,7 +22,7 @@ DONE
 Event based sofeware systems
 * Apex, Apache,
 * Flink, Apache, 
-* Kafka, Apache, LinkedIn,
+* Kafka, Apache, [WS](https://kafka.apache.org/), LinkedIn,
 * NiFi, Apache,
 * Storm, Apache,
 * Spark, Apache
