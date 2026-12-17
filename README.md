@@ -28,19 +28,29 @@ TODO
 * <todo: consider, k8s for deployment in local kinds instance, and docker containers?, >
 * <todo: consider, Gitea for local host cicd pipeline transferable to GitHub, k8s compatible runner,  >
 * <todo: consider, evaluate GitHub for cicd pipeline >
+* <todo: consider, ceph for object store, sqlmesh for transformations, airflow for orchestration, >
 
 DONE
 * <done: consider, intent to commit>
 
 ## Output
 
-Context diagrm - AGW data platform
+Context diagram - AGW data platform
 * Core AGW data platform capabilities
 * End to end data flow
 * Ingress and egress elided, not shown below
 ```
         RDB            CDC        ESP        SAR         DWH
      PostgreSQL --> Debezium --> Kafka --> Apicurio --> Doris
+```
+
+Context diagram 
+* Ceph object store nwp data, extreme weather attribution 
+* SQLMesh transformations, 
+* Airflow orchestration scheduling, 
+* <todo: consider, secondary order of priority after core data platform ecosystem end to end established, >
+```
+     TBD
 ```
 
 ## References
